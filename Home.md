@@ -1,4 +1,4 @@
-# Welcome to the enterprise-dev-repo wiki!
+# Enterprise-dev-repo wiki
 
 ## Allocations:
 * **Business logic and API's** - _Ondřej Gasior_
