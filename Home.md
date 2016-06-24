@@ -1,14 +1,14 @@
-# Web repository for development artifacts
+# Webový repozitár pre vývojové artefakty
 
-* **Lead:**
+* **Vedúci:**
   * RNDr. Filip Nguyen, učo 208428
-* **Students:**
+* **Šudenti:**
   * Bc. Michal Holič, učo 386013
   * Bc. Ondřej Gasior, učo 448273
   * Peter Hutta, učo 433395
 
-## Assignment
-> This project's goal is to create an implementation of a web application which will enable to store and administer development objects.
+## Zadanie
+> Tento projekt má za cíl vytvořit implementaci webové aplikace, která umožní uchovávat vyvojářské artefakty a umožňuje je spravovat.
 
-## Documentation
-* [Project description](https://github.com/Holdo/enterprise-dev-repo/wiki/Project-description)
+## Dokumentácia
+* [Popis projektu](https://github.com/Holdo/enterprise-dev-repo/wiki/Project-description)
