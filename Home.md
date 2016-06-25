@@ -11,4 +11,5 @@
 > Tento projekt má za cíl vytvořit implementaci webové aplikace, která umožní uchovávat vyvojářské artefakty a umožňuje je spravovat.
 
 ## Dokumentácia
+* [ApiDoc](http://holdo.github.io/enterprise-dev-repo/apidocs)
 * [Popis projektu](https://github.com/Holdo/enterprise-dev-repo/wiki/Project-description)
