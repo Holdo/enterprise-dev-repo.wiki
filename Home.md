@@ -13,3 +13,4 @@
 ## Dokumentácia
 * [ApiDoc](http://holdo.github.io/enterprise-dev-repo/apidocs)
 * [Popis projektu](https://github.com/Holdo/enterprise-dev-repo/wiki/Project-description)
+* [Použité technológie](https://github.com/Holdo/enterprise-dev-repo/wiki/Used-technologies)
