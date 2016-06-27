@@ -1,4 +1,4 @@
-## Technológie
+## Technologies
 * [BaseX](http://basex.org/)
 * [FunctX XQuery functions](http://www.xqueryfunctions.com/)
 * [Spring Framework](https://projects.spring.io/spring-framework/)
