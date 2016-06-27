@@ -2,7 +2,7 @@
 
 * **Lead:**
   * RNDr. Filip Nguyen, učo 208428
-* **Devs:**
+* **Developers:**
   * Bc. Michal Holič, učo 386013
   * Bc. Ondřej Gasior, učo 448273
   * Peter Hutta, učo 433395
